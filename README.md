@@ -128,6 +128,6 @@ Présentation de mon activité freelance et de mes services.
 ## ⚡ À propos
 
 ✔️ Freelance & entrepreneur (GUAJAVA SASU)  
-✔️ Spécialiste .NET / React / Architecture  
+✔️ Spécialiste .NET / React / Angular / Architecture  
 ✔️ Orienté performance, sécurité et scalabilité  
 ✔️ Intérêt fort pour le cloud, l’IoT et les systèmes distribués  

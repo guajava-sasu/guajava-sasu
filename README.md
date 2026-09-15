@@ -1,7 +1,7 @@
 # 👋 Bonjour, je suis Nicolas RANO
 
 ### 🧑‍💻 Ingénieur d’études & Développeur Fullstack Freelance  
-**.NET | React | Vue | Architecture Logicielle**
+**.NET | Angular | React | Vue | Architecture Logicielle**
 
 Architecte logiciel et développeur fullstack avec 10 ans d’expérience, spécialisé dans la conception d’applications web robustes, performantes et maintenables.  
 Je mets un fort accent sur le **clean code**, l’architecture et l’expérience utilisateur.
@@ -22,7 +22,7 @@ Je mets un fort accent sur le **clean code**, l’architecture et l’expérienc
 C#, TypeScript, SQL, Java, Python  
 
 ⚙️ **Frameworks :**  
-.NET Core, React, Vue 3, Node.js  
+.NET Core, Angular, React, Vue 3, Node.js, Nest Js 
 
 🗄️ **Base de données :**  
 MongoDB, SQL Server, Oracle  

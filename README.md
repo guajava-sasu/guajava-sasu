@@ -74,7 +74,7 @@ Keycloak, Entra ID, JWT, MongoDB Auth
 - ✅ Securing MongoDB Self-Managed Networking
 - ✅ Data Resilience in MongoDB Self-Managed Deployments
 
-### AI 
+### ⛭ AI 
 - ✅ Building AI Agents with MongoDB
 - ✅ Building RAG Apps Using MongoDB
 - ✅ Building AI-Powered Search with MongoDB Vector Search

@@ -57,7 +57,8 @@ Keycloak, Entra ID, JWT, MongoDB Auth
 - ✅ MongoDB Overview: Core Concepts and Architecture  
 - ✅ CRUD Operations in MongoDB  
 - ✅ MongoDB Aggregation Fundamentals  
-- ✅ From Relational Model (SQL) to MongoDB's Document Model  
+- ✅ From Relational Model (SQL) to MongoDB's Document Model
+- ✅ Search with MongoDB
 
 ### 🏗️ Data Modeling & Performance
 - ✅ MongoDB Schema Design Patterns and Anti-patterns  
@@ -70,8 +71,14 @@ Keycloak, Entra ID, JWT, MongoDB Auth
 ### 🔐 Sécurité & Monitoring
 - ✅ Monitoring MongoDB with Built-in Tools  
 - ✅ Securing MongoDB Self-Managed: Authentication & Authorization  
-- ✅ Securing MongoDB Self-Managed Networking  
+- ✅ Securing MongoDB Self-Managed Networking
+- ✅ Data Resilience in MongoDB Self-Managed Deployments
 
+### AI 
+- ✅ Building AI Agents with MongoDB
+- ✅ Building RAG Apps Using MongoDB
+- ✅ Building AI-Powered Search with MongoDB Vector Search
+  
 ---
 
 ## 🧩 Projets phares
